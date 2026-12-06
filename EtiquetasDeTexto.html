@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html  lang="es"><!--PARA CAMBIAR EL IDIOMA DE LA WEB A ESPAÑOL-->
+
+<head>
+	<title> Etiquetas de texto </title>
+	<meta charset="UTF8"> <!--PARA CAMBIAR LOS CARACTERES A CASTELLANO PARA TENER LAS TILDES, ETC-->
+	<meta name="author" content="Belén López"/> <!--PARA PONER QUIEN ES EL AUTOR DE LA PÁGINA-->
+	<meta name="description" content="HTML Básico"/> <!--PARA LA DESCRIPCION DE LA PÁGINA-->
+	<meta name="keywords" content="Código, HTML, etiqueta, web"/> <!--PARA ESTABLECER PALABRAS CLAVES PARA QUE AL BUSCADOR LE SEA MÁS SENCILLA SU BÚSQUEDA-->
+	<meta name="viewport" content="width=device width, initial scale=1.0"/> <!--PARA ESTABLECER EL VALOR PREDETERMINADO QUE TENDRÁ LA PÁGINA-->
+</head>
+
+<body style="font-family:Arial; font-size:23px; background-color:#E0FCFF;>
+	<h1> Etiquetas de texto en HTML.</h1> <!--PARA ESTABLECER TAMAÑO A TITULOS, ETC, ESTE VA DE h1 A h5-->
+	
+	<br> <!--"br" SIRVE PARA DAR ESPACIO ENTRE EL TEXTO DE ARRIBA CON EL DE ABAJO-->
+	
+	<h2 id="EnlaceAnclaArriba"; style="color:red;">La etiqueta "&lt;p&gt;"</h2>
+	
+	<p style="color:#2773F5";>La etiqueta "p" de párrafo, es una de las más utilizadas <!--style="color:red;" ES PARA AGREGAR COLOR A ESE PÁRRAFO-->
+	en HTML a la hora de estructurar un texto</p>
+	<br>
+	Introduce un espadio de dos líneas de separación <i>(equivalente a <!--EM o I se utiliza para poner el texto en cursiva, y B o STRONG para poner el texto en negrita-->
+	pulsar dos vecer Enter en um editor de texto)</i> con el siguiente
+	párrafo de texto.
+	</p>
+	
+	<p>Si te quieres saltar esto haz click <a href="#EnlaceAnclaEjemplo"; style=background-color:#64BDDE;> AQUÍ </a></p> <!---->
+	
+	<br> <hr style="float:left; background-color:#F527D3; width:1820px;height:10px";/> <br>
+	
+	<h2 style="color:#00296B;">La etiqueta "&lt;p&gt;"</h2><!--si ponemos "&lt; &gt;" se pone como si tuviera las aperturas y cierres de las etiquetas-->
+	
+	<p style="background:#CAE7FC;"><b>La etiqueta "p" de párrafo, es una de las más utilizadas <!--style="background:red;" ES PARA AGREGAR COLOR A ESE PÁRRAFO-->
+	en HTML a la hora de estructurar un texto</b>
+	
+	<br>
+	
+	Introduce un espadio de dos líneas de separación (equivalente a
+	pulsar dos vecer Enter en um editor de texto) con el siguiente
+	párrafo de texto.
+	</p>
+	<br> <hr style="float:left; background-color:#F527D3; width:1820px;height:10px";/> <br>
+	
+	<pre style="text-align:center";> <!--HAZE QUE EL NAVEGADOR RESPETE TODOS LOS SALTOS DE TEXTO, TABULACIONES, ETC QUE TENGA TU PÁRRAFO (nota: si quiero que el texto se quede pegado a la izquierda quitar los espacios)-->
+La etiqueta "pre" o de preformato, sirve para indicar a
+los navegadores que deben respetar los espacios en blanco,
+saltos de línea y tabulaciones que contengan.
+	
+Utiliza la fuente Courier.
+	</pre>
+	
+	<p>Para más información, visita la <a style=background-color:#64BDDE; href="https://educacionadistancia.juntadeandalucia.es/centros/malaga/login/index.php" target="_blank"> Moodle</a> centro </p> <!--target="_blank" es para que el enlace se abra en una nueva pestaña-->
+	
+	<p>Para más información, visita la <a style=background-color:#64BDDE; href="https://educacionadistancia.juntadeandalucia.es/centros/malaga/login/index.php" target="_self"> Moodle</a> centro </p> <!--target="_self" es para que el enlace se abra en la misma pestaña-->
+	
+	<br>
+	
+	<p id="EnlaceAnclaEjemplo">Obsérvese que la forma del enlace de ancla es igual a los hiperenlaces, con la excepción de lo que se referencia no es una URL sino el nombre del ancla precedido por el símbolo “#”. </p>
+	
+	<p>Con HTML es posible acceder a estos enlaces de ancla directamente desde otro documento. Para ello, hay que indicar tanto la URL del documento de destino como el nombre del punto de ancla.</p>
+	
+	<br>
+	
+	<p> <b>Si quiere volver arriba haga click </b><a href="#EnlaceAnclaArriba"; style=background-color:#64BDDE;> AQUÍ </a>.</p>
+	
+	<p><a href=#mailto:"correofalso@gmail.com">ENVIAR CORREO</a></p>
+	
+	<br>
+	
+	<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/1280px-HTML5_logo_and_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" alt="HTML 5" style="display: block; margin: 0 auto; width: 300px;"> <!--SRC para poner la imagen, ALT para el texto alternativo que quieres que ponga, DISPLAY: BLOCK para que la img ocupe toda la línea, MARGIN: 0 AUTO para el margen que va a tener la img, WIDTH: PX para la anchura, HEIGHT: PX para la altura de la img -->
+	
+	<br> <hr style="float:left; background-color:black; width:1820px;height:10px";/>
+	
+	<!--AQUÍ EMPIEZAN LAS TABLAS-->
+	
+	<table border=1>
+		<caption>Componentes de un ordenador</caption>
+		<tr>
+			<th>Componente</th>
+			<th>Función</th>
+			<th>Tipo</th>
+		</tr>
+		<tr>
+			<td>Procesador</td>
+			<td>Ejecuta instrucciones y procesa datos</td>
+			<td>Intel Core i7</td>
+		</tr>
+		<tr>
+			<td>Memoria RAM</td>
+			<td>Almacena temporalmente los datos</td>
+			<td>DDR4</td>
+		</tr>
+		<tr>
+			<td>Disco</td>
+			<td>Guarda archivos y programas</td>
+			<td>SSD</td>
+		</tr>
+		<tr>
+			<td>Tarjeta Gráfica</td>
+			<td>Procesa imágenes y vídeos</td>
+			<td>NVIDIA GeForce RTX</td>
+		</tr>
+	</table>
+
+	
+	<br> <hr style="float:left; background-color:black; width:1820px;height:10px";/>
+	
+	<table style="width:400px; border-spacing: 10px; border: 1px solid black; border-collapse: collapse;">
+		<tr style="background-color: black; color: white;">
+			<td style="border: 1px solid black;">Firstname</th>
+			<td style="border: 1px solid black;">Lastname</th>
+			<td style="border: 1px solid black;">Age</th>
+		</tr>
+		
+		<tr style="text-align: center">
+			<td style="border. 1px solid black; background-color: orange;">Jill</td>
+			<td style="border. 1px solid black; background-color: yellow;">Smith</td>
+			<td style="border. 1px solid black; background-color: orange;">50</td>
+		</tr>
+		
+		<tr style="text-align: center">
+			<td style="border: 1px solid black;">Eve</td>
+			<td style="border: 1px solid black;">Jackson</td>
+			<td style="border: 1px solid black;">94</td>
+		</tr>
+	</table>
+</body>
+
+</html>
