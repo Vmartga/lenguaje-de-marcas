@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Documento principal con iframes</title>
+</head>
+<body>
+<h1>Documento HTML principal</h1>
+<p>Este documento incrusta tres documentos HTML mediante la etiqueta iframe.</p>
+
+<h2>Marco 1. Con borde y desplazamiento automático</h2>
+<iframe src="pagina_fuente.html" width="290" height="250" frameborder="1" scrolling="auto" marginwidth="8" marginheight="8">Texto para cuando el navegador no conoce la etiqueta iframe</iframe>
+
+<h2>Marco 2. Sin borde y sin barras de desplazamiento</h2>
+<iframe src="resumen.html" width="420" height="160" frameborder="0" scrolling="no" marginwidth="0" marginheight="0">Texto para cuando el navegador no conoce la etiqueta iframe</iframe>
+
+<h2>Marco 3. Con borde y barras de desplazamiento</h2>
+<iframe src="apuntes.html" width="480" height="200" frameborder="1" scrolling="yes" marginwidth="16" marginheight="12">Texto para cuando el navegador no conoce la etiqueta iframe</iframe>
+</body>
+</html>
